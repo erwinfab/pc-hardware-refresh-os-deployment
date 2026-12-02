@@ -7,6 +7,7 @@ A comprehensive, three-stage walkthrough demonstrating physical hardware mainten
 ## Project Overview
 
 This project documents the end-to-end rejuvenation and operating system setup of a desktop system. It serves as a practical demonstration of hardware troubleshooting, thermal maintenance, component replacement, and OS installation procedures.
+<img width="500" height="2160" alt="image" src="https://github.com/user-attachments/assets/3eb0c68a-8492-4da1-bb06-b34549dbe4ad" />
 
 ### Key Highlights:
 - Safe CPU thermal maintenance and heatsink servicing
