@@ -34,6 +34,7 @@ This project documents the end-to-end rejuvenation and operating system setup of
 
 ### Stage 1: Physical Maintenance & Component Upgrade
 Focuses on safe component disassembly, thermal interface cleaning, and storage installation.
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/4bc970c5-fc68-4489-a25d-620a10bc296f" />
 
 * **Procedures Covered:**
   * Static electricity precautions and case opening
@@ -57,6 +58,7 @@ Demonstrates the digital preparation necessary to deploy an OS on unformatted st
 
 ### Stage 3: BIOS Configuration & Clean OS Installation
 Walks through booting the system from external media, partitioning the new drive, and completing initial setup.
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/ac734ef7-4007-4aa0-a55a-ef6687df524f" />
 
 * **Procedures Covered:**
   * Accessing BIOS/UEFI settings and configuring boot priority
